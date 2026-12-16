@@ -113,8 +113,8 @@ export default function ConsultationModal({
         `◆ *Service:* ${formData.treatment || "General Consultation"}`,
       ];
 
-      if (formData.symptoms && formData.symptoms.trim()) {
-        lines.push("", `◆ *Symptoms / Notes:* ${formData.symptoms.trim()}`);
+      if (formData.message && formData.message.trim()) {
+        lines.push("", `◆ *Symptoms / Notes:* ${formData.message.trim()}`);
       }
 
       const message = encodeURIComponent(lines.join("\n"));
